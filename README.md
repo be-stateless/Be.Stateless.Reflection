@@ -1,24 +1,22 @@
 # Be.Stateless.Reflection
 
-##### Build Pipelines
+##### Continuous Delivery Workflow
 
-[![][pipeline.mr.badge]][pipeline.mr]
-
-[![][pipeline.ci.badge]][pipeline.ci]
+[![][workflow.cd.badge]][workflow.cd]
 
 ##### Latest Release
 
-[![][nuget.badge]][nuget]
-
 [![][release.badge]][release]
 
-##### Release Preview
+[![][nuget.badge]][nuget]
+
+ <!-- TODO
+##### Latest Preview
 
 [![][nuget.preview.badge]][nuget.preview]
+-->
 
 ##### Documentation
-
-[![][doc.main.badge]][doc.main]
 
 [![][doc.this.badge]][doc.this]
 
@@ -26,29 +24,28 @@
 
 ## Overview
 
-`Be.Stateless.Reflection` is part of the [BizTalk.Factory Runtime][biztalk.factory.runtime] Package. This component provides assembly loader and reflection helper methods for general purpose .NET development that eases the rare occasions on which you have no other choice than to invoke methods via reflection or tap into the assembly loading process.
+Reflection helper methods for general purpose .NET development.
 
-<!-- badges -->
+<!-- GitHub Actions Workflow + Badge -->
 
-[doc.main.badge]: https://img.shields.io/static/v1?label=BizTalk.Factory%20SDK&message=User's%20Guide&color=8CA1AF&logo=readthedocs
-[doc.main]: https://www.stateless.be/ "BizTalk.Factory SDK User's Guide"
-[doc.this.badge]: https://img.shields.io/static/v1?label=Be.Stateless.Reflection&message=User's%20Guide&color=8CA1AF&logo=readthedocs
-[doc.this]: https://www.stateless.be/Reflection "Be.Stateless.Reflection User's Guide"
-[github.badge]: https://img.shields.io/static/v1?label=Repository&message=Be.Stateless.Reflection&logo=github
-[github]: https://github.com/icraftsoftware/Be.Stateless.Reflection "Be.Stateless.Reflection GitHub Repository"
-[help.badge]: https://img.shields.io/static/v1?label=Be.Stateless.Reflection&message=Developer%20Help&color=8CA1AF&logo=microsoftacademic
-[help]: https://github.com/icraftsoftware/biztalk.factory.github.io/blob/master/Help/Reflection/README.md "Be.Stateless.Reflection Developer Help"
+[workflow.cd.badge]: https://img.shields.io/github/actions/workflow/status/be-stateless/Be.Stateless.Reflection/ContinuousDelivery.yml?label=Continuous%20Delivery&style=flat&logo=github
+[workflow.cd]: https://github.com/be-stateless/Be.Stateless.Reflection/actions/workflows/ContinuousDelivery.yml "Be.Stateless.Reflection Continuous Delivery"
+
+<!-- GitHub Release + Badge -->
+
+[release.badge]: https://img.shields.io/github/v/release/be-stateless/Be.Stateless.Reflection?label=Release&logo=github
+[release]: https://github.com/be-stateless/Be.Stateless.Reflection/releases/latest "Be.Stateless.Reflection GitHub Release"
+
+<!-- NuGet Package + Badge -->
+
 [nuget.badge]: https://img.shields.io/nuget/v/Be.Stateless.Reflection.svg?label=Be.Stateless.Reflection&style=flat&logo=nuget
 [nuget]: https://www.nuget.org/packages/Be.Stateless.Reflection "Be.Stateless.Reflection NuGet Package"
-[nuget.preview.badge]: https://badge-factory.azurewebsites.net/package/icraftsoftware/be.stateless/BizTalk.Factory.Preview/Be.Stateless.Reflection?logo=nuget
-[nuget.preview]: https://dev.azure.com/icraftsoftware/be.stateless/_packaging?_a=package&feed=BizTalk.Factory.Preview&package=Be.Stateless.Reflection&protocolType=NuGet "Be.Stateless.Reflection Preview NuGet Package"
-[pipeline.ci.badge]: https://dev.azure.com/icraftsoftware/be.stateless/_apis/build/status/Be.Stateless.Reflection%20Continuous%20Integration?branchName=master&label=Continuous%20Integration%20Build
-[pipeline.ci]: https://dev.azure.com/icraftsoftware/be.stateless/_build/latest?definitionId=90&branchName=master "Be.Stateless.Reflection Continuous Integration Build Pipeline"
-[pipeline.mr.badge]: https://dev.azure.com/icraftsoftware/be.stateless/_apis/build/status/Be.Stateless.Reflection%20Manual%20Release?branchName=master&label=Manual%20Release%20Build
-[pipeline.mr]: https://dev.azure.com/icraftsoftware/be.stateless/_build/latest?definitionId=91&branchName=master "Be.Stateless.Reflection Manual Release Build Pipeline"
-[release.badge]: https://img.shields.io/github/v/release/icraftsoftware/Be.Stateless.Reflection?label=Release&logo=github
-[release]: https://github.com/icraftsoftware/Be.Stateless.Reflection/releases/latest "Be.Stateless.Reflection GitHub Release"
+
+<!-- Documentation Links + Badges -->
+
+[doc.this.badge]: https://img.shields.io/static/v1?label=Be.Stateless.Reflection&message=User's%20Guide&color=8CA1AF&logo=readthedocs
+[doc.this]: https://www.stateless.be/Reflection "Be.Stateless.Reflection User's Guide"
+[help.badge]: https://img.shields.io/static/v1?label=Be.Stateless.Reflection&message=Developer%20Help&color=8CA1AF&logo=microsoftacademic
+[help]: https://github.com/be-stateless/biztalk.factory.github.io/blob/master/Help/Reflection/README.md "Be.Stateless.Reflection Developer Help"
 
 <!-- links -->
-
-[biztalk.factory.runtime]: https://www.stateless.be/BizTalk/Factory/Runtime "BizTalk.Factory Runtime"

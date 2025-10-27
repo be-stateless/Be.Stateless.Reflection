@@ -1,6 +1,6 @@
 #region Copyright & License
 
-// Copyright © 2012 - 2025 François Chabot
+// Copyright © 2012-2025 François Chabot
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -18,8 +18,6 @@
 
 using System.Globalization;
 using System.Reflection;
-using FluentAssertions;
-using Xunit;
 
 namespace Be.Stateless.Reflection.Extensions;
 
@@ -58,10 +56,9 @@ public class AssemblyNameExtensionsFixture
 	[Fact]
 	public void GetPublicKeyTokenStringReturnsValue()
 	{
-		Assembly.GetExecutingAssembly()
-			.GetName()
+		typeof(int).Assembly.GetName()
 			.GetPublicKeyTokenString()
 			.Should()
-			.Be("3707daa0b119fc14");
+			.Be("7cec85d7bea7798e");
 	}
 }
